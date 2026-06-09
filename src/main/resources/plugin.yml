@@ -1,0 +1,22 @@
+name: CustomPickaxes
+version: 1.0.0
+main: ru.servak.custompickaxes.CustomPickaxesPlugin
+api-version: '1.21'
+softdepend:
+  - ProtectionStones
+  - WorldGuard
+commands:
+  custompickaxe:
+    description: Выдать и настроить кастомные кирки.
+    usage: /custompickaxe help
+    permission: custompickaxe.admin
+    aliases:
+      - cpick
+      - cpicka
+permissions:
+  custompickaxe.give:
+    description: Позволяет выдавать кастомные кирки.
+    default: op
+  custompickaxe.admin:
+    description: Позволяет редактировать кастомные кирки.
+    default: op

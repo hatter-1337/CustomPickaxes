@@ -1,0 +1,21 @@
+pickaxes:
+  bedrock:
+    name: "&dКирка бедрока"
+    lore:
+      - "&7Ломает выбранный блок даже если он обычно не ломается."
+    # WOODEN, STONE, IRON, GOLDEN, DIAMOND, NETHERITE
+    base: DIAMOND
+    target-block: BEDROCK
+    drop-block: true
+    max-uses: 100
+    custom-model-data: 0
+
+  obsidian:
+    name: "&6Кирка обсидиана"
+    lore:
+      - "&7Пример кастомной кирки для обсидиана."
+    base: IRON
+    target-block: OBSIDIAN
+    drop-block: true
+    max-uses: 50
+    custom-model-data: 0
